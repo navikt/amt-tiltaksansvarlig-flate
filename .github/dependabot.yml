@@ -27,8 +27,8 @@ updates:
           - 'minor'
     ignore:
       - dependency-name: 'typescript'
-        # Vent til 7.1.0 kommer pga bedre støtte
-        versions: ['7.0.x']
+        # Vent med TypeScript 7 og nyere til typescript-eslint støtter det.
+        versions: ['>=7.0.0']
 
   - package-ecosystem: "github-actions"
     directory: "/"
